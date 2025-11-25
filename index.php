@@ -157,10 +157,10 @@ if (isset($_GET['status'])) {
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
-        // CÓDIGO JAVASCRIPT para llenar el modal de EDICIÓN con los datos de la fila
+        // CÓDIGO JAVASCRIPT para llenar el modal de EDICIÓN con los datos de la fila, para que asi no haya que recargar la página
         var editModal = document.getElementById('editModal')
         editModal.addEventListener('show.bs.modal', function (event) {
-          // Botón que disparó el modal
+          // Botón que disparó el modal del CRUD
           var button = event.relatedTarget
           // Extraer la información de los atributos data-*
           var id = button.getAttribute('data-id')
